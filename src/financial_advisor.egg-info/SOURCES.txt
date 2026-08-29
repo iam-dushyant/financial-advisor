@@ -1,0 +1,15 @@
+pyproject.toml
+src/financial_advisor/__init__.py
+src/financial_advisor.egg-info/PKG-INFO
+src/financial_advisor.egg-info/SOURCES.txt
+src/financial_advisor.egg-info/dependency_links.txt
+src/financial_advisor.egg-info/requires.txt
+src/financial_advisor.egg-info/top_level.txt
+src/financial_advisor/ai/__init__.py
+src/financial_advisor/budgeting/__init__.py
+src/financial_advisor/categorisation/__init__.py
+src/financial_advisor/connectors/__init__.py
+src/financial_advisor/dashboard/__init__.py
+src/financial_advisor/ingestion/__init__.py
+src/financial_advisor/models/__init__.py
+src/financial_advisor/storage/__init__.py
